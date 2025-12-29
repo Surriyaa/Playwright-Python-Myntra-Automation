@@ -1,0 +1,47 @@
+2025-12-02 15:20:44 - INFO - [conftest.py:browser_context] - 55 cookies loaded from cookies.json
+2025-12-02 15:20:44 - INFO - [conftest.py:browser_context] - Cookies sanitized for Playwright injection.
+2025-12-02 15:20:45 - INFO - [conftest.py:browser_context] - Cookies injected successfully into browser context.
+2025-12-02 15:20:46 - INFO - [conftest.py:page] - Opening new Playwright page.
+2025-12-02 15:20:48 - INFO - [conftest.py:page] - Navigation to Myntra successful.
+2025-12-02 15:20:48 - INFO - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - === TEST 1: Add & Remove Multiple Products ===
+2025-12-02 15:20:48 - INFO - [home_page.py:search_for_product] - Searching: Handkerchief
+2025-12-02 15:20:54 - INFO - [home_page.py:search_for_product] - Search results visible.
+2025-12-02 15:20:54 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Opening first product (new tab)…
+2025-12-02 15:20:56 - INFO - [home_page.py:click_first_product_and_add_to_cart] - New tab opened: https://www.myntra.com/handkerchief/bodycare/bodycare-men-pack-of-6-handkerchiefs/21666436/buy
+2025-12-02 15:20:57 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product page loaded.
+2025-12-02 15:20:58 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product tab closed → back to main tab.
+2025-12-02 15:20:59 - INFO - [home_page.py:navigate_back_to_homepage] - Returned to homepage.
+2025-12-02 15:20:59 - INFO - [home_page.py:search_for_product] - Searching: Bath Towel
+2025-12-02 15:21:03 - INFO - [home_page.py:search_for_product] - Search results visible.
+2025-12-02 15:21:03 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Opening first product (new tab)…
+2025-12-02 15:21:04 - INFO - [home_page.py:click_first_product_and_add_to_cart] - New tab opened: https://www.myntra.com/bath-towels/fezora/fezora-hooded-poncho-solid-microfiber-500gsm-super-soft-adult-regular-bath-towel-28x55in/34464244/buy
+2025-12-02 15:21:05 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product page loaded.
+2025-12-02 15:21:07 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product tab closed → back to main tab.
+2025-12-02 15:21:08 - INFO - [home_page.py:navigate_back_to_homepage] - Returned to homepage.
+2025-12-02 15:21:08 - INFO - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - All DDT products added successfully.
+2025-12-02 15:21:08 - INFO - [home_page.py:go_to_cart] - Going to Cart (human-like)…
+2025-12-02 15:21:10 - INFO - [home_page.py:go_to_cart] - Cart page loaded (or forced).
+2025-12-02 15:21:10 - INFO - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - Removing all products from cart...
+2025-12-02 15:21:10 - INFO - [cart_page.py:remove_first_item] - Removing 1 item (human-like)…
+2025-12-02 15:21:13 - INFO - [cart_page.py:remove_first_item] - Removing 1 item (human-like)…
+2025-12-02 15:21:18 - WARNING - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - Cart empty. Removal completed.
+2025-12-02 15:21:18 - INFO - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - === TEST 1 COMPLETE ===
+2025-12-02 15:21:18 - INFO - [conftest.py:page] - Closing Playwright page.
+2025-12-02 15:21:18 - INFO - [conftest.py:page] - Opening new Playwright page.
+2025-12-02 15:21:19 - INFO - [conftest.py:page] - Navigation to Myntra successful.
+2025-12-02 15:21:19 - INFO - [test_myntra_e2e.py:test_place_cod_order] - === TEST 2: Place COD Order ===
+2025-12-02 15:21:19 - INFO - [home_page.py:search_for_product] - Searching: Bath Towel
+2025-12-02 15:21:23 - INFO - [home_page.py:search_for_product] - Search results visible.
+2025-12-02 15:21:23 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Opening first product (new tab)…
+2025-12-02 15:21:24 - INFO - [home_page.py:click_first_product_and_add_to_cart] - New tab opened: https://www.myntra.com/bath-towels/fezora/fezora-hooded-poncho-solid-microfiber-500gsm-super-soft-adult-regular-bath-towel-28x55in/34464244/buy
+2025-12-02 15:21:25 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product page loaded.
+2025-12-02 15:21:27 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product tab closed → back to main tab.
+2025-12-02 15:21:29 - INFO - [home_page.py:go_to_cart] - Going to Cart (human-like)…
+2025-12-02 15:21:31 - INFO - [home_page.py:go_to_cart] - Cart page loaded (or forced).
+2025-12-02 15:21:33 - INFO - [cart_page.py:proceed_to_checkout] - Proceeding to checkout (humanized)…
+2025-12-02 15:21:34 - INFO - [cart_page.py:proceed_to_checkout] - Checkout address loaded.
+2025-12-02 15:21:48 - INFO - [checkout_page.py:complete_payment] - Clicking Place Order
+2025-12-02 15:21:55 - INFO - [checkout_page.py:complete_payment] - Order placed successfully!
+2025-12-02 15:21:55 - INFO - [test_myntra_e2e.py:test_place_cod_order] - === TEST 2 COMPLETE ===
+2025-12-02 15:21:55 - INFO - [conftest.py:page] - Closing Playwright page.
+2025-12-02 15:21:56 - INFO - [conftest.py:browser_context] - Browser context closed.

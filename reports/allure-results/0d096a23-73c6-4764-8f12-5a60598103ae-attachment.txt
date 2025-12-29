@@ -1,0 +1,14 @@
+2025-12-03 17:44:39 - INFO - [conftest.py:page] - Opening Playwright page...
+2025-12-03 17:44:41 - INFO - [test_myntra_e2e.py:test_cancel_last_order] - === TEST 3: Cancel Last Order ===
+2025-12-03 17:44:41 - INFO - [order_history_page.py:go_to_my_orders] - Directly navigating to 'My Orders' page: https://www.myntra.com/my/orders
+2025-12-03 17:44:43 - INFO - [order_history_page.py:go_to_my_orders] - Successfully navigated to 'My Orders' page.
+2025-12-03 17:44:43 - INFO - [order_history_page.py:go_to_my_orders] - 'My Orders' page content loaded and marker found.
+2025-12-03 17:44:44 - INFO - [order_history_page.py:cancel_latest_order] - Starting cancellation flow for first visible order.
+2025-12-03 17:44:44 - INFO - [order_history_page.py:cancel_latest_order] - Clicked 'Cancel' for top-most order.
+2025-12-03 17:44:45 - INFO - [order_history_page.py:cancel_latest_order] - Selected cancellation reason: Ordered By Mistake.
+2025-12-03 17:44:46 - INFO - [order_history_page.py:cancel_latest_order] - Clicked final 'CANCEL' button to submit cancellation.
+2025-12-03 17:45:18 - WARNING - [order_history_page.py:cancel_latest_order] - Did not return to /my/orders quickly after cancellation.
+2025-12-03 17:45:18 - INFO - [order_history_page.py:cancel_latest_order] - Order status shows as 'Cancelled'.
+2025-12-03 17:45:18 - INFO - [test_myntra_e2e.py:test_cancel_last_order] - === TEST 3 COMPLETE ===
+2025-12-03 17:45:18 - INFO - [conftest.py:page] - Closing Playwright page.
+2025-12-03 17:45:18 - INFO - [conftest.py:browser_context] - Browser context closed.

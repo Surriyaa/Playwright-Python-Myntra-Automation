@@ -1,0 +1,552 @@
+[
+  {
+    "name": "X-AB",
+    "value": "b91dca1828ca491fb98294279c53f27b",
+    "domain": "sc-static.net",
+    "path": "/scevent.min.js",
+    "expires": 1764690172.972787,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_pv",
+    "value": "default",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764604116.59505,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dp",
+    "value": "d",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764604176.595136,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "lt_timeout",
+    "value": "1",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764605616.595324,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "lt_session",
+    "value": "1",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764605554.667004,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_d_id",
+    "value": "120b99ff-b9e0-4714-8e79-53f96b4d22a3",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1799163754.667068,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mynt-eupv",
+    "value": "1",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1780155759,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ma_session",
+    "value": "%7B%22id%22%3A%22dc0d4a21-d27d-4f9e-80ad-67c3fd969977-120b99ff-b9e0-4714-8e79-53f96b4d22a3%22%2C%22referrer_url%22%3A%22%22%2C%22utm_medium%22%3A%22%22%2C%22utm_source%22%3A%22%22%2C%22utm_channel%22%3A%22%22%7D",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764605616,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "microsessid",
+    "value": "151",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764605616.595194,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mynt-ulc-api",
+    "value": "pincode%3A600009",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1799163761.126964,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mynt-loc-src",
+    "value": "expiry%3A1764605201126%7Csource%3AIP",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1799163761.127068,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_sv",
+    "value": "F748942CA2D56E53A2DC3CBCB72CA40B~YAAQJK87F/uY16uaAQAAM5KU2h0NV9xSJS7+mj4AfuGfkAtK/dGGPhbIJ7rDrrbsU6shrE1TER1Zm8yxVla3rr+Z7HEeqVcMnxUu4DJJKeJ0pr2PnhuSTFmPVlsMgLKtGg84Xlt6vNMGlbj3Ary5KPGHpzzGp1/pc8rTh5+WJ2NKz9C33UnuyCQ4aUHHcNunlfKZ1cq1dnX9oIv24T/xJWXa+1ty/bUfOKz4qHqO29CJL3hzfmxY/YJrlPkEGaQy~1",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764610961.150251,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AMP_TOKEN",
+    "value": "%24NOT_FOUND",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764607366,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.2.1399567662.1764603766",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1799163766.106315,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gid",
+    "value": "GA1.2.1198465804.1764603766",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764690166,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.1705435002.1764603770",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1772379770,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tvc_VID",
+    "value": "1",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1799163769.883607,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "G_ENABLED_IDPS",
+    "value": "google",
+    "domain": ".www.myntra.com",
+    "path": "/",
+    "expires": 1799163773.025851,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__insp_wid",
+    "value": "617845923",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1796139773.066708,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__insp_slim",
+    "value": "1764603773066",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1796139773.066897,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__insp_nv",
+    "value": "true",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1796139773.067863,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__insp_targlpu",
+    "value": "aHR0cHM6Ly93d3cubXludHJhLmNvbS9sb2dpbj9yZWZlcmVyPWh0dHBzJTNBJTJGJTJGd3d3Lm15bnRyYS5jb20lMkY%3D",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1796139773.06866,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__insp_targlpt",
+    "value": "TXludHJh",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1796139773.068765,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_scid",
+    "value": "-KPDWfRgGUIbFFkdOfY-aw24j9vbMi-f",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1798818173,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1764603774780.445405364659682655",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1772379816,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__insp_norec_sess",
+    "value": "true",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1796139774.840213,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_cs_ex",
+    "value": "1",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1767195816,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_cs_c",
+    "value": "1",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1798767775,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ScCbts",
+    "value": "%5B%5D",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1765208575,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "sc_at",
+    "value": "v2|H4sIAAAAAAAAAE3GwQ2AMAwDwIki2ZDYLdtAVKbo8Hy517EOLZlRg3ckno6xukMqvHO22dpMXLRSOG3vX/EB68YlgkAAAAA=",
+    "domain": ".snapchat.com",
+    "path": "/",
+    "expires": 1798299776.754764,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_TS",
+    "value": "1764603777399",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1769787776.60248,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_DID",
+    "value": "8a1d1016-66de-4cbf-b1e4-53fe4718764a",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1769787776.60257,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TapAd_3WAY_SYNCS",
+    "value": "",
+    "domain": ".tapad.com",
+    "path": "/",
+    "expires": 1769787776.602619,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_sctr",
+    "value": "1%7C1764527400000",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1798818176,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ak_bmsc",
+    "value": "330B940E2BDA9CD0E007FB585072CC9D~000000000000000000000000000000~YAAQJK87F0Se16uaAQAAfNOU2h2LmCJVUHIwm2peiieNTM/dDww82FT9g6Dd/SJiwiyXLxCXG2AXdpXjRHwqPWUqemX4sCw9dD3lUUU6efBua3n3JKg/Q+gGLMP5lgUiKeXgbDo0+bZ15i5frNlL3kMHysjGaPF3QP9nqEhptKRtO9eOL7Lxw1nD2cJODJPvpDwGElFq1efwx/Lk6tAXizRzoFNA0cQD6Axz7gpT1lfPVmcJc4dsLY4P3ncqa4ISA3t7bWqzyubiLZJxo7tJzC+EraMi9U+7nk14g5RMknqwmRF+OEQh0xh1L8fC4Ka+8xoEUWF3rEBmgacd6fFRDErro9cAuY9bUHa93hJDpBLKIcgjF3sZkNvD9MP74wzh1ZMDVUkopf3+FTqROcnrIzGIHs2QbcACKgDYU0eAIKl7XJ3GHfW5Rtj61+23ZlWvgJEB8K4uHjgBKCQrbN9g2HLpPCypiaAGM20RwJhstwOq1Gad7qAPqvLTbcyRmXejntDxpaQkMJXxnIJHJyovkwS7Z5P5vqokXjiQ",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764610955.126332,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "sec_cpt",
+    "value": "34E722E951ED31554BAC8028A206D42F~4~YAAQJK87F+al16uaAQAAIDeV2g6M4htNSNuC95DIYf4ZOBpxXzLwEgk+xR+rkijQ5jmWmu4CoaPzCwlbEeepJ2MJ6aoE0hp3ViASlxyF/YcKjz4P5eK0dF8LcpJV47qTjQQfY0twuZRJssfD3+r7peUNN0gh7d9mOfWkDLY7fwP6hvNFvJwasL03fHJBJbyxdPHHvvzKbIvVrS8tfYxsmg3Dzk8Vy5qeeHUmjGp6jgLTW6uk2HUN9rc11FmJ9O+wK5kEvDu3xy2K1WIcagzbTtsa65s25X4zx8Z6PomATrobLwQCxJHUM0WpAspTKYvorT8fwbkyRw23zQ5vAyaleu3PdsywHlxuoyIK+D93tXkAFq/+VpGhbOUHMhS4O/HekjeebkOZ71S3PNZ5wHmd/cENRG/YBv4aTlCUk62kAistIjFXUen+5FxHSq6Ay6pRU4UvMMxHq7xjwtRr0TaJqCaSpQ4xVluI3PK2niSbfiOb+If1oVdddByfVAjqfU6wZ9vU9Z/2ErYCKd/YxVzYMil2hXrex2ctu8xETIjGhNHUoEVGJZhfknxDMrAvD+A+kvhnqzXxaPjw5KTAllSzCpq0BoBsikuDsyma6uWJdkR27lQS/KoO0mXg9Y2eTxFpcLoM8UTyNbAN1xqrU7xOZnf9z7VpyYKxAPX8pCilWQKE8xfKIgESIYuxjtlpJpiUmliHjrfBiuh8BOTnJen4sFZxFheFzVtH9YiJ/AIkEgJ7e0j63yrIYXJWpJ7zLDvsk/a1rTpyuWZA4a4Gknoq+hBqq/wHe1QdWhkk+JLlXexdTfsAahrpRQRq",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764610975.794734,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "at",
+    "value": "ZXlKcmFXUWlPaUl5SWl3aWRIbHdJam9pU2xkVUlpd2lZV3huSWpvaVVsTXlOVFlpZlEuZXlKemRXSWlPaUl6TVRFNU5qZGtNQzQxWmpjM0xqUmpNalV1T1dNeE5DNDJZalZqTVRFeFpqSmxNemRvUm1jM2FIazFiak0wSWl3aVlYQndUbUZ0WlNJNkltMTViblJ5WVNJc0ltbHpjeUk2SWtsRVJVRWlMQ0owYjJ0bGJsOTBlWEJsSWpvaVlYUWlMQ0p6ZEc5eVpVbGtJam9pTWpJNU55SXNJbXh6YVdRaU9pSTJNalF5TW1ObE9TMW1Namt6TFRRMU1qWXRPRGd3TmkwME9UTTVZekpqTTJaa01Ua3RNVGMyTkRZd016Z3hNell4TkNJc0luQWlPaUl5TWprM0lpd2lZWFZrSWpvaWJYbHVkSEpoTFRBeVpEZGtaV00xTFRoaE1EQXROR00zTkMwNVkyWTNMVGxrTmpKa1ltVmhOV1UyTVNJc0luQndjeUk2TVRBc0ltTnBaSGdpT2lKdGVXNTBjbUV0TURKa04yUmxZelV0T0dFd01DMDBZemMwTFRsalpqY3RPV1EyTW1SaVpXRTFaVFl4SWl3aWMzVmlYM1I1Y0dVaU9qQXNJbk5qYjNCbElqb2lRa0ZUU1VNZ1VFOVNWRUZNSWl3aVpYaHdJam94TnpZME5qQTNOREV6TENKdWFXUjRJam9pTldKaE9USmhaVEl0WTJWall5MHhNV1l3TFRnM05qWXRNRFl6TnpNMFl6STVOREpoSWl3aWFXRjBJam94TnpZME5qQXpPREV6TENKMWFXUjRJam9pTXpFeE9UWTNaREF1TldZM055NDBZekkxTGpsak1UUXVObUkxWXpFeE1XWXlaVE0zYUVabk4yaDVOVzR6TkNKOS5TLUdKZDVFcVVBa1VMNm0yME9TeExzYmtDa3BHZTBjWEdXaDhhanRhS0lfN3BFZ05iQTh3YjJudjdmY2hGcUFxR3VTcU5iSGxNdk5JQWo2ZmMzbHoxUkZEdXM0b19IWkZ0T1FhZC1TakwzV1FDZzlubWI5NkJlbnQtYTBiMmFtVm1IYm83Sy00Y2oyYlVmVjgyS0ROblNsRHJyTENFV2YtNF9lQTZ5SE5UMVk=",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1780371812.935971,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "rt",
+    "value": "ZXlKcmFXUWlPaUl5SWl3aWRIbHdJam9pU2xkVUlpd2lZV3huSWpvaVVsTXlOVFlpZlEuZXlKemRXSWlPaUl6TVRFNU5qZGtNQzQxWmpjM0xqUmpNalV1T1dNeE5DNDJZalZqTVRFeFpqSmxNemRvUm1jM2FIazFiak0wSWl3aWNuUnBkeUk2TWpNek1qZ3dNREFzSW1Gd2NFNWhiV1VpT2lKdGVXNTBjbUVpTENKcGMzTWlPaUpKUkVWQklpd2lkRzlyWlc1ZmRIbHdaU0k2SW5KMElpd2ljM1J2Y21WSlpDSTZJakl5T1RjaUxDSnNjMmxrSWpvaU5qSTBNakpqWlRrdFpqSTVNeTAwTlRJMkxUZzRNRFl0TkRrek9XTXlZek5tWkRFNUxURTNOalEyTURNNE1UTTJNVFFpTENKd0lqb2lNakk1TnlJc0ltRjFaQ0k2SW0xNWJuUnlZUzB3TW1RM1pHVmpOUzA0WVRBd0xUUmpOelF0T1dObU55MDVaRFl5WkdKbFlUVmxOakVpTENKMGIyNGlPakUzTmpRMk1ETTRNVE1zSW5Cd2N5STZNVEFzSW5KMGRDSTZNU3dpWTJsa2VDSTZJbTE1Ym5SeVlTMHdNbVEzWkdWak5TMDRZVEF3TFRSak56UXRPV05tTnkwNVpEWXlaR0psWVRWbE5qRWlMQ0p6ZFdKZmRIbHdaU0k2TUN3aWMyTnZjR1VpT2lKQ1FWTkpReUJRVDFKVVFVd2lMQ0psZUhBaU9qRTNPRGM1TXpFNE1UTXNJbTVwWkhnaU9pSTFZbUU1TW1GbE1pMWpaV05qTFRFeFpqQXRPRGMyTmkwd05qTTNNelJqTWprME1tRWlMQ0pwWVhRaU9qRTNOalEyTURNNE1UTXNJblZwWkhnaU9pSXpNVEU1Tmpka01DNDFaamMzTGpSak1qVXVPV014TkM0MllqVmpNVEV4WmpKbE16ZG9SbWMzYUhrMWJqTTBJbjAuR3VsNTluLVBDaF9zODVvVGs0SGlEczZNYmZySzZXVjQ0VXJjSmhBTlpxYWZEZFloWXlYemlnQW9zeVFtM2w1N0ZqVTN0aTRnbTNXNktDTHkza2l2Q3pvajZHeEJqaHVzNlhhTTlJc3BZejRTYVpvd084YjFsVFg4bDBERWktS1JNUWpHcm9TOEdLNUtSMm5DeERhX3VJYU1RTVpoUzNhR2V0c2piY2RncF9j",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1780371812.936154,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ilgim",
+    "value": "true",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1780674212,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "uidx",
+    "value": "311967d0.5f77.4c25.9c14.6b5c111f2e37hFg7hy5n34",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1767195816.594892,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_mxab_",
+    "value": "config.bucket%3Dregular%3Bpdp.desktop.savedAddress%3Denabled%3Bcoupon.cart.channelAware%3DchannelAware_Enabled%3Breturns.obd%3Denabled%3Brefund.tracker.myorders%3DTest%3Bcart.cartfiller.personalised%3Denabled%3Bpayments.mcotp.disable%3Denabled",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764605614.313965,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "x-mynt-userConsent",
+    "value": "%7B%22blockingType%22%3Anull%7D",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764605614.31407,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bm_sz",
+    "value": "9281023C89F6C774B629C9CAFAA5475B~YAAQJK87FzKp16uaAQAARGGV2h0GHpU9GUkkpTXQvVy9PhRVZKPhJhSBMdGZm4C+CPZmc588rsq4mgSSTh/j2J0BnU4NcY0vWYhxtbzJiKFcSV1+xAHjE5h9TePdXDwLQyLGYtPEW4TGZStlQF7Cw8nXn/Decwvc8V+b3eI7UaKT4AtxG8aQ37e9I+Eu015HglargKPVa0kCkWz/m4TZE7qL/3GiBCWRx+xUPnFlbE6ItbPU5JsHvOrBZwc8Mz295cv3PTOfKCgpCWoZW6iA2sZlYIv7/CGtuZVm03mEgPQoe/buEg64VQLP961Z8Htcs62I1Hix7uxdxkpKIibTlNPqhRF6h1yF75NpcewQNqJQIP6FEyNYsW4i8FF+5v8EiMGDhbye7sQfuvI1SJmxsL8ux02tvPUf1sTvF/ToXexE2nEW+QWgggx94LxW1KndQn4WwPHiyqxJK/8gYp8ErcMu0eHhqUu5PyfumpM=~4535607~3617842",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764618155.314231,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ak_RT",
+    "value": "\"z=1&dm=myntra.com&si=596da2fe-2449-4d84-a489-dc709a3f797b&ss=minbiivj&sl=2&tt=6o7&obo=1&rl=1\"",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1765208614,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utm_track_v1",
+    "value": "%7B%22utm_source%22%3A%22direct%22%2C%22utm_medium%22%3A%22direct%22%2C%22trackstart%22%3A1764603817%2C%22trackend%22%3A1764603877%7D",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764603876.595247,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ru",
+    "value": "CHcIQ09MTGATAxZiY31CDQp7Z0weXlVdWiUBF2NwaU8FCG0LPwUleEAME1RpdEAwIzQxMDM1NTUyODkkMg%3D%3D.9a2f23e5e722e32c736e8c66c36f74c7",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1780155816.595379,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "user_uuid",
+    "value": "311967d0.5f77.4c25.9c14.6b5c111f2e37hFg7hy5n34",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1780155816.595451,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "utrid",
+    "value": "CnEPTk9LG2cIA0VnYmJAMCM0MTAzNTU1Mjg5JDI%3D.6c5aef3f3f28a0822577b203cfb0a0f3",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1780155816.595568,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_xsrf",
+    "value": "XbkqNhw2y7T2ZzLzq1YpDgd30EDx4BHu",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1796139816.59577,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "user_session",
+    "value": "3lOHAuPlqVmCqTCe9XWmSQ.lERPAAS9W9rGlwciDEMdKO3gdwYLjb1TmIhIHzlZ2oIVwecAHpin24qzw3y-bIwtrfySH2ZYZ8dU1Oq7sdvYEGarJM9q-hi_MZJr_c2SnmYeOMEWAGsFt0_kssUtT5GRUbvu32wSEXjyHv9Bec22C51MMADgYcRKYjG40MrS0jS2jQWoG7WQJ6AsE0AH67DPZTqGp0kdjjomSvceZtoRfqT8gs0BLO7Kw6TZ1NBHOnPiEqkNtwi0FesuxLePQ5b1HGjTL1BOIWgnLeYHT4y743FJ_uvvnsRZOkx-W_Id2YZwiBi25qSGX2JSPTGYLtWFispP-BM-oIUdt3lPXbS3M1-7EmwcI2MFUEdGivcQftvy3YIyBxDiY-yuzlALhzcrIc-MtxJLPIpD9qRq42zgZ8dnNN2lNd1ZD0k-2d6KuWG7j7a-4pVLXyaYfFbbm6rg.1764603817515.86400000.dCI_USZ5-Za-6pA6BDw95sEDZ7i9T7l7soroYRfrXVs",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764604416.595887,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_scid_r",
+    "value": "8SPDWfRgGUIbFFkdOfY-aw24j9vbMi-f9O5Lqg",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1798818216,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "x-mynt-pca",
+    "value": "oNzPI56s736n52sGidh7tGpXhN2lRu58OpkHl1ucvmyYfU4ZjcNBYVnWtJJPjpfKVKDie5UYUcdEtbljlIVNHHDLG0M8rMeDWEQIk_ZTlcl430QEfT9iUdy-19T00UUCYxZFbjhfH8qh0God8aqINculpu-OZv27R5pjJbIfBz0baXrylxj0wJk2Ol84L1Q%3D",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1799163816.772195,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "newUser",
+    "value": "true",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1764603936,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUmPyDC74DMpKrqVoGGhRv-0CLSrlmhJth-UXN4p82lpgYk6khdQ7iQeVFVe",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1799163817.086299,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_abck",
+    "value": "A8B8E5D74AC8FDA467A92A05B9300BB6~-1~YAAQRa87FzzzEquaAQAASaeV2g757ElQcgCfhta6xsctXk8W+P/QxrHHiluJOa7bI5y77EzTKb+mapliowQug9R8uX2LrSnXAka57btr72hdc3vBCXwhCDG4HjdRjAtuNZi/tXZGvLGwk9T+qVFwNHoWs0xwTw7J2uN7xvQUbkhrDv7qi+lAdAwipqfWgpFFJPRW8BQHzMIeeLobJ82mkriB7BC8nWy/fHYrkJ+ZlrZqiWF+j3jbe5ekHRDBJvf2Wd9az2/PsWuDPADcSJj51Fho8NBDt1eECDKWFk3zEyQ3N4oo4SYdOhqstgBIbgfLfXepoNAV8tfSF6ZCf11EiJ0lzB3HQncM7T7x7Z9JjNxTDCKWMer0dDV6RZGPs8BEYC9N+OpkmYHWtfycwK7MQ2ZW8+4qxMbVXjz0dBhjrj02wwXnPyH4USwknKZPRQlRQpW6ITzteTDN8+wJ4wt5k7QP5zxn/M+CqFnL4LZwmD/8HkmGmxp5wAvOr7JVdpZ9/xU28glbxWmHRB3Sw7XI1QdqR2JhU2zVWGi/pbP70Ng4u6csRnC4Ys613jbROES2dzVTv2w14PrsSFgzQbBs+y9l3zWSjR7QcRaNwqvdB353CxrQUdrZEigDFi1GREVu9QNkVjCDo5QzV6fqwF4AeKpoBqkhwBiakszKFHJmtaRiQ6I0Vob8MXvXg7M5Lh9YzNKFUaGh60Z7REYUQcG1XxI+cYJqFQGtT6I3jSKSBaFkWuaSqOJ1FX2HYmlhRMSt1gsQZiKYmleSGC2BMB46uA8T9xeL58cgpfg6OAEjin+/QJXrxT0=~-1~-1~-1~AAQAAAAE%2f%2f%2f%2f%2fxyB4TWa+sTKg0ij80NdYQyOEp6oQ4zKwxWcwN3lV7nGEKlgWdyeH0oqJxsceouI0Di4M8VQth97LiL8YF3m0FnBpxoe3lSODDAT~-1",
+    "domain": ".myntra.com",
+    "path": "/",
+    "expires": 1796139831.184688,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

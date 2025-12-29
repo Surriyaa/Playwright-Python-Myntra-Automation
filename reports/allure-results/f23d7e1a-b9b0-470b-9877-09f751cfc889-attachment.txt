@@ -1,0 +1,26 @@
+2025-12-03 17:43:14 - INFO - [conftest.py:browser_context] - 55 cookies loaded from cookies.json
+2025-12-03 17:43:16 - INFO - [conftest.py:page] - Opening Playwright page...
+2025-12-03 17:43:19 - INFO - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - === TEST 1: Add & Remove Multiple Products ===
+2025-12-03 17:43:19 - INFO - [home_page.py:search_for_product] - Searching: Handkerchief
+2025-12-03 17:43:26 - INFO - [home_page.py:search_for_product] - Search results visible.
+2025-12-03 17:43:26 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Opening first product (new tab)…
+2025-12-03 17:43:27 - INFO - [home_page.py:click_first_product_and_add_to_cart] - New tab opened: https://www.myntra.com/handkerchief/bodycare/bodycare-men-pack-of-6-handkerchiefs/21666436/buy
+2025-12-03 17:43:28 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product page loaded.
+2025-12-03 17:43:31 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product tab closed → back to main tab.
+2025-12-03 17:43:32 - INFO - [home_page.py:navigate_back_to_homepage] - Returned to homepage.
+2025-12-03 17:43:32 - INFO - [home_page.py:search_for_product] - Searching: Bath Towel
+2025-12-03 17:43:38 - INFO - [home_page.py:search_for_product] - Search results visible.
+2025-12-03 17:43:38 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Opening first product (new tab)…
+2025-12-03 17:43:40 - INFO - [home_page.py:click_first_product_and_add_to_cart] - New tab opened: https://www.myntra.com/bath-towels/haus+%26+kinder/haus--kinder-white--blue-printed-cotton-225-gsm-bath-towel/36937104/buy
+2025-12-03 17:43:41 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product page loaded.
+2025-12-03 17:43:43 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product tab closed → back to main tab.
+2025-12-03 17:43:44 - INFO - [home_page.py:navigate_back_to_homepage] - Returned to homepage.
+2025-12-03 17:43:44 - INFO - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - All DDT products added successfully.
+2025-12-03 17:43:44 - INFO - [home_page.py:go_to_cart] - Going to Cart (human-like)…
+2025-12-03 17:43:48 - INFO - [home_page.py:go_to_cart] - Cart page loaded (or forced).
+2025-12-03 17:43:48 - INFO - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - Removing all products from cart...
+2025-12-03 17:43:48 - INFO - [cart_page.py:remove_first_item] - Removing 1 item (human-like)…
+2025-12-03 17:43:51 - INFO - [cart_page.py:remove_first_item] - Removing 1 item (human-like)…
+2025-12-03 17:43:56 - WARNING - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - Cart empty. Removal completed.
+2025-12-03 17:43:56 - INFO - [test_myntra_e2e.py:test_add_and_remove_ddt_products] - === TEST 1 COMPLETE ===
+2025-12-03 17:43:56 - INFO - [conftest.py:page] - Closing Playwright page.

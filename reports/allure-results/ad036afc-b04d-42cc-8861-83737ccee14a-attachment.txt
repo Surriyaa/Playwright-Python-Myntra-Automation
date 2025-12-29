@@ -1,0 +1,16 @@
+2025-12-03 17:43:56 - INFO - [conftest.py:page] - Opening Playwright page...
+2025-12-03 17:43:58 - INFO - [test_myntra_e2e.py:test_place_cod_order] - === TEST 2: Place COD Order ===
+2025-12-03 17:43:58 - INFO - [home_page.py:search_for_product] - Searching: Bath Towel
+2025-12-03 17:44:04 - INFO - [home_page.py:search_for_product] - Search results visible.
+2025-12-03 17:44:04 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Opening first product (new tab)…
+2025-12-03 17:44:06 - INFO - [home_page.py:click_first_product_and_add_to_cart] - New tab opened: https://www.myntra.com/bath-towels/haus+%26+kinder/haus--kinder-white--blue-printed-cotton-225-gsm-bath-towel/36937104/buy
+2025-12-03 17:44:07 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product page loaded.
+2025-12-03 17:44:09 - INFO - [home_page.py:click_first_product_and_add_to_cart] - Product tab closed → back to main tab.
+2025-12-03 17:44:11 - INFO - [home_page.py:go_to_cart] - Going to Cart (human-like)…
+2025-12-03 17:44:14 - INFO - [home_page.py:go_to_cart] - Cart page loaded (or forced).
+2025-12-03 17:44:16 - INFO - [cart_page.py:proceed_to_checkout] - Proceeding to checkout (humanized)…
+2025-12-03 17:44:18 - INFO - [cart_page.py:proceed_to_checkout] - Checkout address loaded.
+2025-12-03 17:44:32 - INFO - [checkout_page.py:complete_payment] - Clicking Place Order
+2025-12-03 17:44:39 - INFO - [checkout_page.py:complete_payment] - Order placed successfully!
+2025-12-03 17:44:39 - INFO - [test_myntra_e2e.py:test_place_cod_order] - === TEST 2 COMPLETE ===
+2025-12-03 17:44:39 - INFO - [conftest.py:page] - Closing Playwright page.
